@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سینا رستگاری | سایت شخصی</title>
+<style>
+:root{
+  --bg:#0f172a; --card:#1e293b; --text:#f1f5f9;
+  --muted:#94a3b8; --accent:#06b6d4;
+  --accent-2:linear-gradient(90deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+body{font-family:"Tahoma","Vazir",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;transition:0.3s}
+body.light{--bg:#f1f5f9;--card:#ffffff;--text:#0f172a;--muted:#64748b;--accent:#06b6d4}
+*{margin:0;padding:0;box-sizing:border-box}
+.container{max-width:960px;margin:40px auto;padding:20px}
+.card{background:var(--card);border-radius:22px;padding:32px;
+  box-shadow:0 10px 30px rgba(0,0,0,.55);display:flex;flex-wrap:wrap;
+  gap:32px;align-items:flex-start;animation:fadeIn .9s ease;transition:0.3s}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.avatar{flex:0 0 220px;height:220px;border-radius:18px;overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.info{flex:1;min-width:260px}
+h1{font-size:28px;margin-bottom:6px}
+.role{color:var(--muted);margin-bottom:18px;font-size:15px}
+.bio{margin-bottom:22px;color:#dce9f7}
+.skills h3,.section h3{margin-bottom:12px}
+.skills ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);font-weight:600;font-size:14px;transition:0.3s}
+.skill.spark{background:var(--accent-2);color:#fff;box-shadow:0 4px 12px rgba(81,91,212,.4)}
+.skill:hover{transform:scale(1.1);background:var(--accent);color:#fff;}
+.actions,.socials{display:flex;flex-wrap:wrap;gap:10px}
+.btn,.socials a{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;
+  border-radius:10px;text-decoration:none;color:#fff;font-weight:bold;
+  background:var(--accent);border:none;cursor:pointer;transition:.25s}
+.btn:hover,.socials a:hover{opacity:1;transform:translateY(-3px) scale(1.05);box-shadow:0 6px 18px rgba(0,0,0,.35);}
+.socials a{background:rgba(255,255,255,.07);font-weight:600}
+footer{text-align:center;color:var(--muted);margin-top:25px;font-size:13px}
+#themeToggle{margin-bottom:20px;}
+.projects{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;}
+.project{flex:1 1 200px;background:var(--card);border-radius:16px;
+  overflow:hidden;box-shadow:0 6px 15px rgba(0,0,0,.3);transition:0.3s}
+.project img{width:100%;display:block}
+.project p{padding:8px;text-align:center;color:var(--text)}
+.project:hover{transform:scale(1.05)}
+@media(max-width:720px){.card{flex-direction:column;align-items:center;text-align:center}}
+</style>
+</head>
+<body>
+<div class="container">
+  <button id="themeToggle" class="btn">🌙 / ☀️</button>
+  <div class="card">
+    <div class="avatar">
+      <img src="https://s6.uupload.ir/files/photo1759006809_(1)_gbr3.jpeg" alt="سینا رستگاری">
+    </div>
+    <div class="info">
+      <h1>سینا رستگاری</h1>
+      <div class="role">دانش‌آموز رشته شبکه و نرم افزار</div>
+      <p class="bio">سلام😊 من سینا رستگاری هستم؛ دانش‌آموز رشتهٔ کامپیوتر و علاقه‌مند به توسعهٔ وب و برنامه‌نویسی. اینجا می‌تونی راه‌های ارتباطی و مهارت‌های منو ببینی.</p>
+      
+      <div class="skills">
+        <h3>مهارت‌ها</h3>
+        <ul>
+          <li class="skill">HTML</li>
+          <li class="skill">CSS</li>
+          <li class="skill">JavaScript</li>
+          <li class="skill spark">C# (C Sharp)</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>تماس</h3>
+        <div class="actions">
+          <a class="btn" href="tel:09014160197">📞 تماس: 09014160197</a>
+          <button class="btn" id="copyPhone">📋 کپی شماره</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>شبکه‌های اجتماعی</h3>
+        <div class="socials">
+          <a href="https://t.me/sina_rastgary" target="_blank">🚀 تلگرام</a>
+          <a href="https://instagram.com/sina_rastgari11228" target="_blank">📷 اینستاگرام</a>
+          <a href="#" class="btn" id="resumeBtn">📇 دانلود کارت ویزیت</a>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>نمونه کارها</h3>
+        <div class="projects">
+          <div class="project">
+            <img src="https://via.placeholder.com/300x200.png?text=پروژه+۱" alt="پروژه ۱">
+            <p>وب‌سایت شخصی</p>
+          </div>
+          <div class="project">
+            <img src="https://via.placeholder.com/300x200.png?text=پروژه+۲" alt="پروژه ۲">
+            <p>بازی ساده JS</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <footer>© 2025 — طراحی شده توسط سینا رستگاری</footer>
+</div>
+
+<script>
+// کپی شماره
+document.getElementById("copyPhone").addEventListener("click", ()=>{
+  const phone="09014160197";
+  navigator.clipboard.writeText(phone).then(()=>{alert("شماره کپی شد: "+phone)});
+});
+
+// vCard
+document.getElementById("resumeBtn").addEventListener("click",(e)=>{
+  e.preventDefault();
+  const vcard=`BEGIN:VCARD\nVERSION:3.0\nFN:سینا رستگاری\nTEL;TYPE=CELL:09014160197\nURL:https://t.me/sina_rastgary\nURL:https://instagram.com/sina_rastgari11228\nEND:VCARD`;
+  const blob=new Blob([vcard],{type:"text/vcard"});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");
+  a.href=url;a.download="sina_rastgari.vcf";a.click();
+  URL.revokeObjectURL(url);
+});
+
+// حالت تاریک/روشن
+document.getElementById("themeToggle").addEventListener("click", ()=>{
+  document.body.classList.toggle("light");
+});
+</script>
+</body>
+</html>
